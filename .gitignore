@@ -221,3 +221,30 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+
+# Don't want GitHub to store every single file on your computer. 
+# For example, your Python virtual environment and potentially very large raw dataset 
+# should not be uploaded.
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset files - download separately
+data/raw/
+data/processed/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Secrets and credentials
+.env
+*.pem
